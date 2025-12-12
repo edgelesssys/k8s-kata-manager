@@ -35,7 +35,7 @@ import (
 	cdiapi "tags.cncf.io/container-device-interface/pkg/cdi"
 
 	api "github.com/NVIDIA/k8s-kata-manager/api/v1alpha1/config"
-	"github.com/NVIDIA/k8s-kata-manager/internal/cdi"
+	"github.com/NVIDIA/k8s-kata-manager/cdi"
 	k8sclient "github.com/NVIDIA/k8s-kata-manager/internal/client-go"
 	"github.com/NVIDIA/k8s-kata-manager/internal/kata/transform"
 	"github.com/NVIDIA/k8s-kata-manager/internal/oras"
